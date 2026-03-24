@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUKUS Lounge & Restaurant | Luxury Dining in Ramgarh</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+    <!-- Loading Animation -->
+    <div id="loader" class="loader-wrapper">
+        <div class="loader-content">
+            <h2 class="loader-logo">AUKUS</h2>
+            <div class="loader-ring"></div>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/918404838800" target="_blank" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">AUKUS<span>.</span></a>
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#menu">Menu</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle Light/Dark Mode">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <a href="#reservation" class="btn btn-primary nav-btn">Reserve</a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section id="home" class="hero parallax">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1 class="reveal fade-up">AUKUS LOUNGE & RESTAURANT</h1>
+                <p class="subtitle reveal fade-up delay-1">Luxury Dining Experience in Ramgarh</p>
+                <div class="hero-buttons reveal fade-up delay-2">
+                    <a href="#menu" class="btn btn-outline">View Menu</a>
+                    <a href="#reservation" class="btn btn-primary">Book a Table</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. About Restaurant -->
+        <section id="about" class="about section-padding">
+            <div class="container about-container">
+                <div class="about-image-wrapper reveal fade-right">
+                    <div class="about-image">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweqwI9SDtA3pNy-Mv-5M9UTZqMb_WUU-igeiWD-fNJBDxSUXV7oo6QI6Ft6V5VnzTVvYzYTaJfQZ4_j90LEIMOmlS_kNkpSIFGfHF8iWZw-b8pilZXI2qMG1lnGp0x2pOvXJ5eMN=s1360-w1360-h1020-rw" alt="AUKUS Lounge Atmosphere">
+                    </div>
+                </div>
+                <div class="about-text reveal fade-left">
+                    <div class="section-title">
+                        <span class="subtitle-small">Discover</span>
+                        <h2>An Unforgettable Atmosphere</h2>
+                    </div>
+                    <p>Welcome to AUKUS Lounge & Restaurant, where culinary excellence meets unparalleled ambiance. Inspired by the finest 5-star hotel experiences, we bring luxury dining to the heart of Ramgarh.</p>
+                    <p>Our expert chefs craft every dish with the finest ingredients, ensuring an explosion of flavors in every bite. Whether you are looking for a romantic dinner, a family gathering, or a place to unwind, our elegant lounge offers the perfect setting.</p>
+                    <a href="#gallery" class="link-btn">Explore Gallery <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Food & Ambience Gallery -->
+        <section id="gallery" class="gallery section-padding bg-alt">
+            <div class="container">
+                <div class="section-title text-center reveal fade-up">
+                    <span class="subtitle-small">Experience</span>
+                    <h2>Our Ambiance</h2>
+                </div>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item reveal fade-up">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipN5ciLIfa2M0QjHewoU9TKT2QwnpZsf9up-X_Q-=s1360-w1360-h1020-rw" alt="Gallery Image 1">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item reveal fade-up delay-1">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipPQsIWYRaB18qN9tZ9IEnk3Z6ZAd7xIife0uffM=s1360-w1360-h1020-rw" alt="Gallery Image 2">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item reveal fade-up delay-2">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwerUqemUknpBBE_uLxgJ4hchLW7UgzL2P-BxSASMwfBocohXU1xAJ2EcQ2JDW-NOkoy9YAJ5M_JXm3f03aGo48JWFmIz7srxP2pO6F4uVg0R3MGmltynrRrEKT-nhhnG7GBNucRxLPWhKL0=s1360-w1360-h1020-rw" alt="Gallery Image 3">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                    <div class="gallery-item reveal fade-up delay-3">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipPB57tdpGRP1BY4M1GJJqk3w5jkYrKCS7eDJnT3=w141-h101-n-k-no-nu" alt="Gallery Image 4">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Restaurant Menu -->
+        <section id="menu" class="menu section-padding">
+            <div class="container">
+                <div class="section-title text-center reveal fade-up">
+                    <span class="subtitle-small">Culinary Delights</span>
+                    <h2>Our Signature Menu</h2>
+                </div>
+                
+                <div class="menu-filters reveal fade-up">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="starters">Starters</button>
+                    <button class="filter-btn" data-filter="tandoori">Tandoori</button>
+                    <button class="filter-btn" data-filter="chinese">Chinese</button>
+                    <button class="filter-btn" data-filter="main">Main Course</button>
+                    <button class="filter-btn" data-filter="desserts">Desserts</button>
+                    <button class="filter-btn" data-filter="beverages">Beverages</button>
+                </div>
+
+                <div class="menu-grid">
+                    <!-- Starter -->
+                    <div class="menu-item glass-card reveal fade-up" data-category="starters">
+                        <div class="menu-item-header">
+                            <h3>Crispy Corn</h3>
+                            <span class="price">₹220</span>
+                        </div>
+                        <p class="menu-description">Golden fried sweet corn tossed with bell peppers and tangy spices.</p>
+                    </div>
+
+                    <!-- Tandoori -->
+                    <div class="menu-item glass-card reveal fade-up" data-category="tandoori">
+                        <div class="menu-item-header">
+                            <h3>Paneer Tikka</h3>
+                            <span class="price">₹280</span>
+                        </div>
+                        <p class="menu-description">Cottage cheese cubes marinated in yogurt and Indian spices, grilled to perfection.</p>
+                    </div>
+
+                    <div class="menu-item glass-card reveal fade-up" data-category="tandoori">
+                        <div class="menu-item-header">
+                            <h3>Chicken Murgh Malai Tikka</h3>
+                            <span class="price">₹350</span>
+                        </div>
+                        <p class="menu-description">Tender chicken pieces marinated in creamy cheese and cashew paste.</p>
+                    </div>
+
+                    <!-- Chinese -->
+                    <div class="menu-item glass-card reveal fade-up" data-category="chinese">
+                        <div class="menu-item-header">
+                            <h3>Chilli Chicken</h3>
+                            <span class="price">₹320</span>
+                        </div>
+                        <p class="menu-description">Crispy chicken tossed in a spicy and tangy soy-based sauce with bell peppers.</p>
+                    </div>
+
+                    <!-- Main Course -->
+                    <div class="menu-item glass-card reveal fade-up" data-category="main">
+                        <div class="menu-item-header">
+                            <h3>Dal Makhani</h3>
+                            <span class="price">₹260</span>
+                        </div>
+                        <p class="menu-description">Slow-cooked black lentils simmered overnight for a rich, creamy texture.</p>
+                    </div>
+
+                    <div class="menu-item glass-card reveal fade-up" data-category="main">
+                        <div class="menu-item-header">
+                            <h3>Butter Chicken</h3>
+                            <span class="price">₹420</span>
+                        </div>
+                        <p class="menu-description">Classic roasted chicken simmered in a rich tomato, butter, and cream gravy.</p>
+                    </div>
+
+                    <!-- Desserts -->
+                    <div class="menu-item glass-card reveal fade-up" data-category="desserts">
+                        <div class="menu-item-header">
+                            <h3>Sizzling Brownie</h3>
+                            <span class="price">₹250</span>
+                        </div>
+                        <p class="menu-description">Warm chocolate brownie topped with vanilla ice cream and hot fudge sauce.</p>
+                    </div>
+
+                    <!-- Beverages -->
+                    <div class="menu-item glass-card reveal fade-up" data-category="beverages">
+                        <div class="menu-item-header">
+                            <h3>Virgin Mojito</h3>
+                            <span class="price">₹180</span>
+                        </div>
+                        <p class="menu-description">Refreshing blend of mint, lime, and soda.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Table Reservation -->
+        <section id="reservation" class="reservation section-padding parallax">
+            <div class="overlay"></div>
+            <div class="container reveal fade-up">
+                <div class="reservation-grid">
+                    <div class="reservation-text">
+                        <span class="subtitle-small">Book a Table</span>
+                        <h2>Reserve Your Spot</h2>
+                        <p>Secure your table at AUKUS Lounge & Restaurant for an unforgettable dining experience. Complete the form and our team will confirm your reservation shortly.</p>
+                        <div class="contact-card mt-4">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Call Us Directly</h4>
+                                <a href="tel:+918404838800">+91 8404838800</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reservation-form glass-card">
+                        <form id="bookingForm">
+                            <div class="form-group">
+                                <input type="text" id="name" required placeholder="Your Name">
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="phone" required placeholder="Your Phone Number">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <select id="guests" required>
+                                        <option value="" disabled selected>Select Guests</option>
+                                        <option value="1">1 Person</option>
+                                        <option value="2">2 People</option>
+                                        <option value="3">3 People</option>
+                                        <option value="4">4 People</option>
+                                        <option value="5+">5+ People</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <input type="date" id="date" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <input type="time" id="time" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">Reserve Table</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Customer Reviews -->
+        <section id="reviews" class="reviews section-padding bg-alt">
+            <div class="container">
+                <div class="section-title text-center reveal fade-up">
+                    <span class="subtitle-small">Testimonials</span>
+                    <h2>What Our Guests Say</h2>
+                </div>
+                
+                <div class="reviews-grid reveal fade-up delay-1">
+                    <div class="review-card glass-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"Absolutely stunning place! The ambiance is unparalleled in Ramgarh. The food was exquisite, especially the Butter Chicken. A true luxury experience."</p>
+                        <h4 class="reviewer-name">- Amit Sharma</h4>
+                    </div>
+                    
+                    <div class="review-card glass-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="review-text">"The aesthetic of this lounge is mind-blowing. Great service and the cocktails/mocktails are fantastic. Perfect for celebrations."</p>
+                        <h4 class="reviewer-name">- Priya Singh</h4>
+                    </div>
+                    
+                    <div class="review-card glass-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"Loved the glassmorphism theme and the vibe. We tried the Tandoori platters and they were so delicious. Highly recommend AUKUS!"</p>
+                        <h4 class="reviewer-name">- Rahul Verma</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Location & Contact -->
+        <section id="contact" class="contact section-padding">
+            <div class="container">
+                <div class="section-title text-center reveal fade-up">
+                    <span class="subtitle-small">Find Us</span>
+                    <h2>Location & Contact</h2>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-info reveal fade-right">
+                        <div class="info-item glass-card">
+                            <div class="icon-wrap"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <h3>Our Location</h3>
+                                <p>G.S Complex, Near Panchwati Ivy Lane Apartment,<br>Ramgarh Cantonment, Jharkhand 829122, India</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item glass-card">
+                            <div class="icon-wrap"><i class="fas fa-phone-alt"></i></div>
+                            <div>
+                                <h3>Contact Number</h3>
+                                <p>+91 8404838800</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item glass-card">
+                            <div class="icon-wrap"><i class="far fa-clock"></i></div>
+                            <div>
+                                <h3>Opening Hours</h3>
+                                <p>Everyday: 11:00 AM - 11:00 PM</p>
+                            </div>
+                        </div>
+                        
+                        <a href="https://wa.me/918404838800" target="_blank" class="btn btn-primary mt-3"><i class="fab fa-whatsapp mr-2"></i> Message on WhatsApp</a>
+                    </div>
+                    
+                    <div class="map-container glass-card reveal fade-left">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.766348421008!2d85.518621!3d23.6425979!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f4e3c3b5b5b5b5%3A0x6b6b6b6b6b6b6b6b!2sG.S%20Complex%2C%20Ramgarh%20Cantonment%2C%20Jharkhand%20829122!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin" 
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 8. Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo">AUKUS<span>.</span></a>
+                <p>Luxury Dining Experience in Ramgarh.<br>Where elegance meets culinary art.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#menu">Our Menu</a></li>
+                    <li><a href="#reservation">Book a Table</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 AUKUS Lounge & Restaurant. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
